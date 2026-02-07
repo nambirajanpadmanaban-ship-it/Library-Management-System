@@ -1,0 +1,7 @@
+[1mdiff --git a/lib.py b/lib.py[m
+[1mindex 981c89e..cb1d6d7 100644[m
+[1m--- a/lib.py[m
+[1m+++ b/lib.py[m
+[36m@@ -1 +1,2 @@[m
+ print("Library Management System Started") [m
+[32m+[m[32mprint("Student Registration Module Updated")[m[41m [m
